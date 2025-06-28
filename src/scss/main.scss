@@ -1,2 +1,6 @@
 // * Це головний sass/scss файл проекту
 // * імпортуйте сюди всі інші ваші файли sass/scss
+@import "./base/modern-normalize.scss";
+@import "./base/typography.scss";
+@import "./base/variables.scss";
+@import "./base/core.scss";
