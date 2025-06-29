@@ -1,0 +1,27 @@
+.logos__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    border-bottom: 1px solid $black-color-accent;
+    padding-top: 70px;
+    padding-bottom: 70px;
+
+    @media (max-width: 1200px) {
+        gap: 20px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    @media (max-width: 768px) {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+}
+
+.logos__link {
+    padding: 15px 40px;
+    background-color: $white-color;
+    border-radius: 50px;
+}
