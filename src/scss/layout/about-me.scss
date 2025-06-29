@@ -8,6 +8,10 @@ padding-top: 93px;
 padding-bottom: 93px;
 width: 100%;
 
+@media (max-width: 1440px) {
+gap: 40px;
+}
+
 @media (max-width: 1200px) {
 flex-direction: column;
 gap: 30px;
@@ -46,8 +50,8 @@ font-weight: 800;
     flex-direction: column;
     justify-content: start;
 background-color: $black-color-accent;
-padding: 60px 70px 60px 0px;
-width: 40%;
+padding: 60px 70px 60px 10px;
+width: 28%;
 
 @media (max-width:1200px) {
     width: 100%;
