@@ -1,6 +1,9 @@
-.container {
+body {
     max-width: 1920px;
     margin-inline: auto;
+}
+
+.container {
     padding-inline: 70px;
     background-color: $white-background-color;
 
