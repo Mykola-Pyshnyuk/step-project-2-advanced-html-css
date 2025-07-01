@@ -6,5 +6,3 @@
 #  Створив такі гілки як: header, section-about-me, section-hero,  section-logos, section-our-team, section-selected-work.
 # 
 # 
-
-
