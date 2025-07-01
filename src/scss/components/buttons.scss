@@ -1,0 +1,25 @@
+.button__row-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+padding: 10px 30px;
+background: $black-color-accent;
+
+font-family: $gilroy-medium-family;
+font-weight: 400;
+font-size: 18px;
+text-transform: capitalize;
+color: $white-color;
+
+&::after {
+    content: '';
+    display: inline-block;
+    width: 24px;
+    height: 17px;
+    background-image: url('../images/icon-row/row-right.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-left: 10px;
+}
+}
